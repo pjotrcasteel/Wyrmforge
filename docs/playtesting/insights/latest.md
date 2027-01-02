@@ -1,6 +1,6 @@
 # WyrmForge — anonymized playtest insights
 
-Updated: 2027-01-01 (UTC)
+Updated: 2027-01-02 (UTC)
 
 > **PUBLIC AGGREGATES ONLY.** Individual reports, text, seeds, report IDs,
 > device fingerprints and raw session evidence are never published here.
